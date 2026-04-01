@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="SBSDB" Class="SBDataDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="WebSettings" ConnectionString="Data Source=(LocalDB)\v11.0;AttachDbFilename=|DataDirectory|\SBSDB.mdf;Integrated Security=True" SettingsObjectName="System.Configuration.ConfigurationManager.ConnectionStrings" SettingsPropertyName="SBDBConnectionString" Provider="System.Data.SqlClient" />
+  <Function Name="dbo.CreateUser" Method="CreateUser">
+    <Parameter Name="UserFName" Parameter="userFName" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="UserLName" Parameter="userLName" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Gender" Parameter="gender" Type="System.String" DbType="NVarChar(10)" />
+    <Parameter Name="Email" Parameter="email" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="Password" Parameter="password" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Contact" Parameter="contact" Type="System.String" DbType="NVarChar(13)" />
+    <Parameter Name="Address" Parameter="address" Type="System.String" DbType="NVarChar(MAX)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.ImageGallery" Method="ImageGallery">
+    <Parameter Name="Image_Name" Parameter="image_Name" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Image_Path" Parameter="image_Path" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Image_Title" Parameter="image_Title" Type="System.String" DbType="NVarChar(200)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.PressReleases" Method="PressReleases">
+    <Parameter Name="Image_Name" Parameter="image_Name" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Image_Path" Parameter="image_Path" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Image_Title" Parameter="image_Title" Type="System.String" DbType="NVarChar(200)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.AddTeamMember" Method="AddTeamMember">
+    <Parameter Name="Image_Name" Parameter="image_Name" Type="System.String" DbType="NVarChar(50)" />
+    <Parameter Name="Image_Path" Parameter="image_Path" Type="System.String" DbType="NVarChar(50)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.Latest_Update" Method="Latest_Update">
+    <Parameter Name="Update_Heading" Parameter="update_Heading" Type="System.String" DbType="NVarChar(500)" />
+    <Parameter Name="Update_Description" Parameter="update_Description" Type="System.String" DbType="NVarChar(MAX)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.QMessage" Method="QMessage">
+    <Parameter Name="Name" Parameter="name" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="Email" Parameter="email" Type="System.String" DbType="NVarChar(100)" />
+    <Parameter Name="Contact" Parameter="contact" Type="System.String" DbType="NVarChar(13)" />
+    <Parameter Name="Address" Parameter="address" Type="System.String" DbType="NVarChar(200)" />
+    <Parameter Name="QMessage" Parameter="qMessage" Type="System.String" DbType="NVarChar(MAX)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.DeleteImage" Method="DeleteImage">
+    <Parameter Name="Image_Path" Parameter="image_Path" Type="System.String" DbType="NVarChar(MAX)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.AddVedio" Method="AddVedio">
+    <Parameter Name="SN" Parameter="sN" Type="System.Int32" DbType="Int" />
+    <Parameter Name="Ved_Heading" Parameter="ved_Heading" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Ved_Url" Parameter="ved_Url" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Ved_Des" Parameter="ved_Des" Type="System.String" DbType="NVarChar(MAX)" />
+    <Parameter Name="Ved_Date" Parameter="ved_Date" Type="System.String" DbType="VarChar(50)" />
+    <Return Type="System.Int32" />
+  </Function>
+  <Function Name="dbo.AddPrograms" Method="AddPrograms">
+    <Parameter Name="Title" Parameter="title" Type="System.String" DbType="NVarChar(500)" />
+    <Parameter Name="Description" Parameter="description" Type="System.String" DbType="NVarChar(MAX)" />
+    <Return Type="System.Int32" />
+  </Function>
+</Database>
