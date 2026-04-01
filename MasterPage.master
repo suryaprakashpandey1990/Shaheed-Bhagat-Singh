@@ -1,0 +1,287 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterPage.master.cs" Inherits="MasterPage" %>
+
+<!DOCTYPE html>
+<html lang="en">
+<meta http-equiv="content-type" content="text/html;charset=UTF-8" />
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+	 
+    <title>Shaheed Bhagat Singh Seva Samiti, Rewa, MP, INDIA</title>
+    <meta name="description" content="Shaheed Bhagat Singh Seva Samiti, Rewa, MP, Seva Trust NGO" >
+    
+  
+    <!-- Bootstrap -->
+    <link rel="stylesheet" type="text/css" href="assets/css/bootstrap.min.css" >    
+    <!-- Main Style -->
+    <link rel="stylesheet" type="text/css" href="assets/css/main.css">
+    <!-- Responsive Style -->
+    <link rel="stylesheet" type="text/css" href="assets/css/responsive.css">
+    <!-- Fonts -->
+    <link rel="stylesheet" type="text/css" href="assets/fonts/font-awesome.min.css">
+    <!-- Icon -->
+    <link rel="stylesheet" type="text/css" href="assets/fonts/simple-line-icons.css"> 
+    <!-- Slicknav -->
+    <link rel="stylesheet" type="text/css" href="assets/css/slicknav.css">
+    <!-- Nivo Lightbox -->
+    <link rel="stylesheet" type="text/css" href="assets/css/nivo-lightbox.css" > 
+    <!-- Animate -->
+    <link rel="stylesheet" type="text/css" href="assets/css/animate.css">
+    <!-- Owl carousel -->
+    <link rel="stylesheet" type="text/css" href="assets/css/owl.carousel.css">   
+   
+    <!-- Color CSS Styles  -->
+    <link rel="stylesheet" type="text/css" href="assets/css/colors/default.css" media="screen" /> 
+    <!-- HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries -->
+  
+    
+  </head>
+  <body>
+    <!-- Header Area wrapper Starts -->
+    <header id="header-wrap">
+      <!-- Roof area Starts -->
+      <div id="roof" class="hidden-xs" style="background:#ec343c; color:#fff;">
+          <div class="container">
+            <div class="col-md-6 col-sm-6" >
+              <div class="info-bar-address">
+                 <i class="icon-phone"></i> +91 9229959318, 8839258471
+              </div>
+            </div>
+            <div class="col-md-6 col-sm-6">
+              <!-- Quick Contacts Starts -->
+              <div class="quick-contacts">
+                  
+                  <span><i class="icon-envelope"></i><a href="mailto:shribalakrishna@gmail.com" style="color:#FFFFFF;">sbsewasamiti@gmail.com</a></span>
+              </div>
+              <!-- Quick Contacts End -->
+            </div>
+          </div>
+      </div>
+      <!-- Roof area End -->
+
+      <!-- Nav Menu Section Start -->
+       <div class="navigation-menu" >
+        <nav class="navbar navbar-default navbar-event" style="background:#0f368b;">
+          <div class="container" >
+            <!-- Brand and toggle get grouped for better mobile display -->
+            <div class="navbar-header col-md-2">
+              <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar" aria-expanded="false">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              <a class="navbar-brand" href="Default.aspx"><img src="assets/img/logo.png" alt=""></a>
+            </div>
+                        <div class="collapse navbar-collapse" id="navbar">
+              <ul class="nav navbar-nav navbar-right">
+                <li><a href="Default.aspx">Home</a></li> 
+                
+                <li class="dropdown " ><a class="dropdown-toggle" data-toggle="dropdown" href="#" >About us <span class="caret"></span></a>
+                   <ul class="dropdown-menu">
+                    <li><a href="About_us.aspx">ABOUT US</a></li>
+					<li><a href="About_Nasha_Mukti.aspx">ABOUT NASHA MUKTI</a></li>
+                    <li><a href="Our_program.aspx">OUR PROGRAMM</a></li>
+                   <li><a href="Press_release.aspx">PRESS RELEASE</a></li>
+                   <li><a href="Document.aspx">DOCUMENTS</a></li>
+                   </ul>
+                </li>
+                                              
+                 <li><a href="Ragistration.aspx">Ragistration</a></li>           
+                 <li ><a href="Team_Member.aspx">Team Member</a></li>
+				 
+                  <li class="dropdown">
+                 <a class="dropdown-toggle" data-toggle="dropdown" href="#" > Gallery <span class="caret"></span></a>
+                 <ul class="dropdown-menu">
+                     <li><a href="Picture_gallery.aspx">PICTURE GALLERY</a></li>
+                     <li><a href="Video_gallery.aspx">VIDEO GALLERY</a></li>
+                  </ul>
+                 </li>
+				  
+				 <li><a href="Audit_report.aspx">AUDITS</a></li>  
+				 <li><a href="Donation.aspx">DONATION</a></li>           
+                 <li class="dropdown">
+                 <a class="dropdown-toggle" data-toggle="dropdown" href="contact.html" > Contact <span class="caret"></span></a>
+                 <ul class="dropdown-menu">
+                     <li><a href="Contact_us.aspx">CONTACT US</a></li>
+                     <li><a href="How_to_Reach.aspx">HOW TO REACH </a></li>
+                     <li><a href="Query_form.aspx">QUERY US</a></li>
+                  </ul> 
+                 </li>                
+              </ul>
+			 
+            </div><!-- /navbar-collapse -->
+          </div><!-- /container -->
+
+          <!-- Mobile Menu Start -->
+          <ul class="wpb-mobile-menu">
+            	<li><a href="Default.aspx">HOME</a></li>  
+                <li><a href="#">ABOUT US</a>
+                <ul class="dropdown">
+                    <li><a href="About_us.aspx">ABOUT US</a></li>
+					<li><a href="About_Nasha_Mukti.aspx">ABOUT NASHA MUKTI</a></li>
+                    <li><a href="Our_program.aspx">OUR PROGRAMM</a></li>
+                   <li><a href="Press_release.aspx">PRESS RELEASE</a></li>
+                   <li><a href="Document.aspx">DOCUMENTS</a></li>
+				
+                   </ul></li>
+                   <li><a href="Ragistration.aspx">REGISTRATION</a></li>           
+                 <li ><a href="Team_Member.aspx">TEAM MEMBER</a></li>
+                 
+                 <li><a href="#">GALLERY</a>
+               <ul class="dropdown">
+                     <li><a href="Picture_gallery.aspx"> PICTURE GALLERY</a></li>
+                     <li><a href="Video_gallery.aspx">VIDEO GALLERY</a></li>
+				
+                   </ul>
+                </li>
+                 <li><a href="Audit_report.aspx">AUDITS REPORT</a></li>  
+				 <li><a href="Donation.aspx">DONATION</a></li>  
+				          
+                <li><a href="#">CONTACT</a>
+               <ul class="dropdown">
+                     <li><a href="Contact_us.aspx"> CONTACT US</a></li>
+                     <li><a href="How_to_Reach.aspx">HOW TO REACH </a></li>
+                     <li><a href="Query_form.aspx">QUERY US</a></li>
+                   </ul>
+			 </li>             
+             </ul>
+			 
+          <!-- Mobile Menu End -->
+
+        </nav>
+      </div>
+      <!-- Nav Menu Section End -->
+    </header>
+    <!-- Header Area wrapper End -->
+	 <div class="vr-tour"> 
+	<a href="https://www.facebook.com/nashamukatbharat.andolan" class="stickyLeft" target="_blank"><b> Facebook page </b></a>
+</div>  
+   <!-- Main Slider Section Start -->
+      <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+      </asp:ContentPlaceHolder>   
+ <!-- Footer Section Start -->   
+    <footer class="section" style="background:#0f368b;">  
+      <div class="container" >
+        <div class="row">
+          <div class="col-md-3 col-sm-6 col-xs-12">
+            <h3><img src="assets/img/logo.png" ></h3>
+           <div class="social-icon">
+<a class="social" href="#"><i class="fa fa-facebook"></i></a>
+<a class="social" href="#"><i class="fa fa-twitter"></i></a>
+<a class="social" href="#"><i class="fa fa-linkedin"></i></a>
+ <a class="social" href="#"><i class="fa  fa-pinterest"></i></a>
+<a class="social" href="#"><i class="fa fa-google-plus"></i></a> 
+</div>
+          </div>
+          
+            
+          <div class="col-md-2 col-sm-6 col-xs-12">
+            <h3>Quick Link</h3>
+            <ul>
+                 <li><a href="Default.aspx">Home</a></li>
+                 <li><a href="About_us.aspx">About us</a></li>
+                 <li><a href="About_Nasha_Mukti.aspx">About Nasha Mukti</a></li>
+                 <li><a href="Our_program.aspx">Our Programm</a></li>              
+                 <li><a href="Press_release.aspx">Rress Release</a></li>       
+                 <li><a href="Team_Member.aspx">Team Member</a></li>           
+                 <li><a href="Audit_report.aspx">Audits Report</a></li>                 
+            </ul>
+          </div>
+          <div class="col-md-3 col-sm-6 col-xs-12">
+            <h3>Shaheed Bhagat Singh Seva Samiti</h3>
+           <ul>
+                 <li><a href="Ragistration.aspx">Ragistration</a></li>
+                 <li><a href="Donation.aspx">Donation</a></li>              
+                 <li><a href="Picture_gallery.aspx">Picture Gallery</a></li>          
+                 <li><a href="Video_gallery.aspx">Video Gallery</a></li>      
+                 <li><a href="Contact_us.aspx">Contact us</a></li>   
+                 <li><a href="How_to_Reach.aspx">How to Reach</a></li>        
+                 <li><a href="Admin/Pages/Default.aspx">Admin Login</a></li>     
+                         
+            </ul>
+          </div>
+          <div class="col-md-4 col-sm-6 col-xs-12">
+            <h3>Address</h3>
+            <p><strong>Shaheed Bhagat Singh Seva Samiti</strong><br>
+Nai Basti, Padra, Rewa<br>
+Distt. – Rewa, MP, <br>
+Pin code - 486001 <br><br>
+ E Mail : <a href="mailto:sbsewsamiti@gmail.com">sbsewsamiti@gmail.com</a>
+              
+              
+            </p>
+<table width="175" style="color:#fff; font-size: 13px;">
+<tr><td width="52">Mobile : </td><td width="111"><a href="tel:9229959318">+91 9229959318, </a>  </td></tr>
+<tr><td> </td><td>  <a href="tel:8839258471">+91  8839258471</a>    </td></tr>
+
+ </table>
+ 
+
+          </div>          
+        </div>
+      </div>      
+    </footer>  
+    <!-- Footer Section End -->  
+    <!-- Main contetn End -->
+
+    <!-- Copytight Start -->
+    <section id="copyright" style="background:#ec343c;">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12">
+            <p class="copyright-text text-center">
+             © 
+               <a href="#" style="color:#fff;">
+               shaheedbhagatsinghsevasamiti.com,
+              </a>2020 All Rights Reserved.<br>
+			  Design & Developed by -  <a href="http://vindhyagroup.org/" target="_blank" style="color:#fff;">Vindhya Group of Technologies</a> 
+            </p>
+          </div>
+        </div>
+      </div>
+    </section> 
+    <!-- Copytight End -->   
+
+    <!-- Go to Top Link -->
+    <a href="#" class="back-to-top">
+    <i class="icon-arrow-up"></i>
+    </a>
+  
+     <!-- jQuery Load -->    
+    <script src="assets/js/jquery.min.js"></script>
+    <!-- Bootstrap JS -->
+    <script src="assets/js/bootstrap.min.js"></script>
+    <!-- Countdown Js -->
+    <script src="assets/js/jquery.countdown.min.js"></script>
+    <!-- Smooth scroll JS -->   
+    <script src="assets/js/smooth-scroll.js"></script>        
+    <!-- Wow Scroll -->
+    <script src="assets/js/wow.js"></script>
+    <!-- Owl carousel -->
+    <script src="assets/js/owl.carousel.min.js"></script>
+    <!-- Slicknav js -->
+    <script src="assets/js/jquery.slicknav.js"></script>
+    <!--  Nivo lightbox Js -->
+    <script src="assets/js/nivo-lightbox.js"></script>   
+    <!-- Contact Form Scripts -->
+    <script src="assets/js/form-validator.min.js"></script>  
+    <script src="assets/js/contact-form-script.js"></script>    
+ 
+    <!-- All Js plugin -->
+    <script src="assets/js/main.js"></script> 
+    <!-- Map JS -->
+    <script type="text/javascript" src="assets/js/jquery.mapit.min.js"></script>
+    <script src="assets/js/initializers.js"></script>
+    <script>
+	$(function(){
+    $('.carousel').carousel({
+      interval: 2000
+    });
+});
+</script>
+
+  </body>
+
+</html>
